@@ -1,0 +1,1 @@
+{ "name": "qrforge", "version": "1.0.0", "description": "QR code generator written from scratch: Reed-Solomon error correction, versions 1 to 6, four correction levels, mask scoring and SVG output.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8800" }, "license": "MIT" }

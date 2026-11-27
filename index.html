@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QR Forge</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">QR<em>forge</em></div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main><section class="panel"><h1>Make a code</h1><label>Text or link<textarea id="text" rows="3">https://youssefyaser.dev</textarea></label>
+<div class="row"><label>Error correction<select id="lvl"><option value="L">L, 7%</option><option value="M" selected>M, 15%</option><option value="Q">Q, 25%</option><option value="H">H, 30%</option></select></label>
+<label>Mask<select id="mask"><option value="">Best</option></select></label></div>
+<div id="info" class="info"></div><div id="err" class="err"></div><button id="dl" class="go">Download SVG</button></section>
+<section class="sticker"><div id="out" class="out"></div></section></main>
+<script type="module" src="app.js"></script></body></html>
